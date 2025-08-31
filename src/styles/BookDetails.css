@@ -1,0 +1,94 @@
+.book-details-container {
+  display: flex;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.book-image img {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.book-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.book-info h1 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.book-info h3 {
+  font-size: 1.2rem;
+  color: #7f8c8d;
+  margin: 0;
+}
+
+.book-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+.book-description {
+  font-size: 1rem;
+  color: #34495e;
+  line-height: 1.5;
+}
+
+.buy-now-button, .back-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.buy-now-button {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: white;
+}
+
+.buy-now-button:hover {
+  background: linear-gradient(90deg, #2575fc, #6a11cb);
+}
+
+.back-button {
+  background: #bdc3c7;
+  color: #2c3e50;
+}
+
+.back-button:hover {
+  background: #95a5a6;
+}
+
+.loading {
+  text-align: center;
+  margin: 40px;
+  font-size: 1.2rem;
+  color: #7f8c8d;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .book-details-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .book-info {
+    align-items: center;
+    text-align: center;
+  }
+}
